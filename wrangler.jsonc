@@ -1,0 +1,23 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "bab-proxy-worker",
+  "main": "src/index.ts",
+  "compatibility_date": "2024-12-01",
+  "compatibility_flags": ["nodejs_compat"],
+
+  // Default config values (can be overridden via secrets)
+  "vars": {
+    "MAX_RESPONSE_SIZE_MB": "10",
+    "MAX_HTML_SIZE_MB": "7",
+    "DEFAULT_TIMEOUT_MS": "10000",
+    "MAX_TIMEOUT_MS": "30000"
+  }
+
+  // To add API key protection:
+  // 1. Run: wrangler secret put BAB_API_KEY
+  // 2. Enter your secret key when prompted
+  //
+  // To configure allowed origins:
+  // 1. Run: wrangler secret put ALLOWED_ORIGINS
+  // 2. Enter comma-separated origins (or * for all)
+}
