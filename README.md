@@ -166,7 +166,3 @@ This proxy includes SSRF protection that blocks:
 - Private IP ranges (10.x, 172.16-31.x, 192.168.x, 127.x)
 - Cloud metadata endpoints (169.254.169.254)
 - Local hostnames (localhost, \*.local)
-
-## License
-
-MIT
